@@ -4,10 +4,10 @@ This project provides a containerized Go REST server and a Python client for que
 
 ## Table of Contents
 
-1.  [Features](https://www.google.com/search?q=%23features)
-2.  [Prerequisites](https://www.google.com/search?q=%23prerequisites)
-3.  [Building and Running the Application](https://www.google.com/search?q=%23building-and-running-the-application)
-4.  [API Endpoints](https://www.google.com/search?q=%23api-endpoints)
+1.  Features
+2.  Prerequisites
+3.  Building and Running the Application
+4.  API Endpoints
 
 -----
 
